@@ -1,0 +1,32 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "resistances"
+	group: "54F5DA02D0DBEF1A"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensura:textures/skill/resistance/pain_nullification.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "04726E795B6E51F7"
+	order_index: 0
+	quest_links: [ ]
+	quests: [{
+		id: "0A40335DE444EE67"
+		rewards: [{
+			id: "0C67CA4DFCC89355"
+			item: {
+				count: 1
+				id: "tensura:silver_coin"
+			}
+			type: "item"
+		}]
+		tasks: [{
+			id: "78AA5E82FF39E3E2"
+			type: "checkmark"
+		}]
+		x: -0.5d
+		y: -0.5d
+	}]
+}

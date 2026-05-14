@@ -1,0 +1,32 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ultimate"
+	group: "54F5DA02D0DBEF1A"
+	icon: {
+		components: {
+			"ftbquests:icon": "ascension:textures/skill/ultimate/slayer_of_dragons.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "206B22CBA1D86118"
+	order_index: 5
+	quest_links: [ ]
+	quests: [{
+		id: "5CF5BED83AA09269"
+		rewards: [{
+			id: "6FC1F2D95E059163"
+			item: {
+				count: 1
+				id: "tensura:silver_coin"
+			}
+			type: "item"
+		}]
+		tasks: [{
+			id: "4B36068C68D09A02"
+			type: "checkmark"
+		}]
+		x: -9.5d
+		y: -2.0d
+	}]
+}

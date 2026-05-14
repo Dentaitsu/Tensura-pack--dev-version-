@@ -1,0 +1,22 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "the_end"
+	group: "047092D9B473C1FE"
+	icon: {
+		id: "cataclysm:enderite_block"
+	}
+	id: "3780919CC08BBEED"
+	order_index: 2
+	quest_links: [ ]
+	quests: [{
+		id: "291A21EEA5935397"
+		tasks: [{
+			dimension: "minecraft:the_end"
+			id: "2E4988F26089E2DC"
+			type: "dimension"
+		}]
+		x: -32.5d
+		y: -12.5d
+	}]
+}

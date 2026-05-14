@@ -1,0 +1,32 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "strength_progress"
+	group: "30052B923D9D3E2C"
+	icon: {
+		components: {
+			"ftbquests:icon": "mysticism:textures/skill/extra/mithril_strength.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "2B2E6AD37D27722B"
+	order_index: 1
+	quest_links: [ ]
+	quests: [{
+		id: "391EC80CBE5587C5"
+		tasks: [{
+			advancement: "tensura:a_rank"
+			criterion: ""
+			icon: {
+				components: {
+					"ftbquests:icon": "tensura:textures/battlewill/roaring_lion_punch.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "7E3CC9AF00AA1469"
+			type: "advancement"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}

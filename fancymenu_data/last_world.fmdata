@@ -1,0 +1,7 @@
+type = last_world
+
+last_world {
+  is_server = false
+  world = C:/Users/denta/curseforge/minecraft/Instances/Tensura pack (dev version)/saves/New World
+}
+

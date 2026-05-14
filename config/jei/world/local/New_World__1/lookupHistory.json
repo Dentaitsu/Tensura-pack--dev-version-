@@ -1,0 +1,19 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"mysticism:ritual_scythe","components":{"tensura:max_existence_point":10000.0,"tensura:existence_point":10000.0,"tensura:existence_durability":10000.0,"tensura:existence_gain":0.04}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tensura:magic_tome","components":{"tensura:skill":"tensura:magic_wall"}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tensura:magic_tome","components":{"tensura:skill":"tensura:summon_daemon"}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tensura_skill_books:skill_study_book","components":{"minecraft:custom_data":{"skill_id":"tensura:summon_otherworlder"},"minecraft:custom_name":"{\"extra\":[\": \",{\"translate\":\"tensura.skill.summon_otherworlder\"}],\"translate\":\"item.tensura_skill_books.skill_study_book\"}","minecraft:lore":["{\"color\":\"gray\",\"extra\":[{\"translate\":\"tensura.skill.summon_otherworlder\"},\" (tensura:summon_otherworlder)\"],\"italic\":true,\"text\":\"\"}"]}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tensura_skill_books:skill_study_book","components":{"minecraft:custom_data":{"random_category":"ALL"},"minecraft:custom_name":"{\"extra\":[\": \",{\"translate\":\"book.tensura_skill_books.random.all\"}],\"translate\":\"item.tensura_skill_books.skill_study_book\"}","minecraft:lore":["{\"color\":\"gray\",\"extra\":[{\"translate\":\"book.tensura_skill_books.random.all\"}],\"italic\":true,\"text\":\"\"}"]}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tensura_skill_books:skill_study_book","components":{"minecraft:custom_data":{"skill_id":"tensura:absolute_severance"},"minecraft:custom_name":"{\"extra\":[\": \",{\"translate\":\"tensura.skill.absolute_severance\"}],\"translate\":\"item.tensura_skill_books.skill_study_book\"}","minecraft:lore":["{\"color\":\"gray\",\"extra\":[{\"translate\":\"tensura.skill.absolute_severance\"},\" (tensura:absolute_severance)\"],\"italic\":true,\"text\":\"\"}"]}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tensura:daemon_core"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tensura:daemon_essence"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tensura_skill_books:skill_study_book","components":{"minecraft:custom_data":{"skill_id":"tensura:summon_daemon"},"minecraft:custom_name":"{\"extra\":[\": \",{\"translate\":\"tensura.skill.summon_daemon\"}],\"translate\":\"item.tensura_skill_books.skill_study_book\"}","minecraft:lore":["{\"color\":\"gray\",\"extra\":[{\"translate\":\"tensura.skill.summon_daemon\"},\" (tensura:summon_daemon)\"],\"italic\":true,\"text\":\"\"}"]}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tensura:pouch_special_a"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tensura:pouch_b"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tensura:gold_coin"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tensura:silver_coin"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tensura:bronze_coin"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tensura:stellar_gold_coin"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:spruce_trapdoor"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

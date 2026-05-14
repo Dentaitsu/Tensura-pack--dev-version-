@@ -1,0 +1,14 @@
+{
+	version: 1
+	uuid: "24766ed339dd422bb495229e15a608b8"
+	name: "Dentaitsu#24766ed3"
+	lock: false
+	rewards_blocked: false
+	task_progress: { }
+	started: { }
+	completed: { }
+	repeatable: { }
+	completion_count: { }
+	claimed_rewards: { }
+	player_data: { }
+}

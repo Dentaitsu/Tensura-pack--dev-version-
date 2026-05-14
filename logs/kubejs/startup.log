@@ -1,0 +1,14 @@
+[14:54:16] [INIT] KubeJS 2101.7.2-build.368; MC 2101 NeoForge
+[14:54:16] [INIT] Loaded plugins:
+[14:54:16] [INIT] - dev.latvian.mods.kubejs.plugin.builtin.BuiltinKubeJSPlugin
+[14:54:16] [INIT] - dev.latvian.mods.kubejs.plugin.builtin.BuiltinKubeJSClientPlugin
+[14:54:16] [INIT] - dev.latvian.mods.kubejs.integration.architectury.ArchitecturyIntegration
+[14:54:16] [INIT] - com.almostreliable.lootjs.kube.LootJSPlugin
+[14:54:16] [INIT] - dev.uncandango.kubejstweaks.kubejs.kjs71.plugin.KJSTPlugin
+[14:54:16] [INIT] - dev.uncandango.kubejstweaks.kubejs.kjs72.plugin.KJSTPlugin
+[14:54:16] [INIT] - dev.ftb.mods.ftbxmodcompat.neoforge.ftbquests.kubejs.FTBQuestsKubeJSPlugin
+[14:54:16] [INIT] - dev.ftb.mods.ftbxmodcompat.neoforge.ftbchunks.kubejs.FTBChunksKubeJSPlugin
+[14:54:16] [INIT] - dev.ftb.mods.ftbxmodcompat.neoforge.ftbteams.kubejs.FTBTeamsKubeJSPlugin
+[14:54:17] [INFO] Loaded 0/0 KubeJS startup scripts in 0.609 s with 0 errors and 0 warnings
+[14:54:17] [INFO] Validated 2 files in kubejs/assets/ in 1ms
+[14:54:17] [INFO] Validated 0 files in kubejs/data/ in 0ms

@@ -1,0 +1,188 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sell"
+	group: "4ED30A8E3E708CEE"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensura:item/stellar_gold_coin"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "5A9035EB88194070"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			id: "68EEE798F1784852"
+			rewards: [{
+				auto: "enabled"
+				count: 5
+				id: "3889B4F84DA68ECB"
+				item: {
+					count: 1
+					id: "tensura:silver_coin"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				entity: "iceandfire:fire_dragon"
+				icon: {
+					components: {
+						"ftbquests:icon": "iceandfire:item/dragonegg_red"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "33409A494DED42C4"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				components: {
+					"ftbquests:icon": "iceandfire:item/dragonegg_electric"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "5826C111D5287A09"
+			rewards: [{
+				auto: "enabled"
+				count: 5
+				id: "263DF77133EC291A"
+				item: {
+					count: 1
+					id: "tensura:silver_coin"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				entity: "iceandfire:lightning_dragon"
+				id: "260276850279C564"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.5d
+			y: -1.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				components: {
+					"ftbquests:icon": "iceandfire:item/dragonegg_blue"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "3B72869FDD94CE95"
+			rewards: [{
+				auto: "enabled"
+				count: 5
+				id: "293739832F28A5AA"
+				item: {
+					count: 1
+					id: "tensura:silver_coin"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				entity: "iceandfire:ice_dragon"
+				id: "014F0D611E8D981F"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.5d
+			y: -1.5d
+		}
+		{
+			can_repeat: true
+			id: "71BF733ACDBD43A1"
+			rewards: [{
+				id: "305A0E208737A780"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "339A70523972D8FE"
+				item: { count: 1, id: "tensura:silver_coin" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.5d
+		}
+		{
+			can_repeat: true
+			id: "70295E596D342D63"
+			rewards: [{
+				id: "18E1D72169F647EC"
+				item: {
+					count: 1
+					id: "tensura:stellar_gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "0352BDC9C32741A1"
+				item: { count: 1, id: "tensura:gold_coin" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.5d
+		}
+		{
+			can_repeat: true
+			id: "42BD9C6B2DF1C8A8"
+			rewards: [{
+				count: 10
+				id: "47339B9ED53D0184"
+				item: {
+					count: 1
+					id: "tensura:silver_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "534DCC02B3B3100C"
+				item: { count: 1, id: "tensura:gold_coin" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			id: "084B61AF575D68A7"
+			rewards: [{
+				count: 10
+				id: "63ACF71AC372ACB2"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "1BD875DAD98457F6"
+				item: { count: 1, id: "tensura:stellar_gold_coin" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.0d
+		}
+	]
+}

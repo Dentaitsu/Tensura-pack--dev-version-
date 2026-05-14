@@ -1,0 +1,32 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "spiritual"
+	group: "0D90094331914447"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensura:textures/magic/spiritual/magma_surge.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "2C16E98AC6EB4B0E"
+	order_index: 2
+	quest_links: [ ]
+	quests: [{
+		id: "348A66CFEE7CDEA7"
+		rewards: [{
+			id: "03082F78F3CA9F12"
+			item: {
+				count: 1
+				id: "tensura:silver_coin"
+			}
+			type: "item"
+		}]
+		tasks: [{
+			id: "43FCCFE05595C0BC"
+			type: "checkmark"
+		}]
+		x: -9.5d
+		y: -2.0d
+	}]
+}

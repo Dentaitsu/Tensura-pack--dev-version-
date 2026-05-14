@@ -1,0 +1,131 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "evolution_human"
+	group: "003A7B49D6FC7E86"
+	id: "668982F56BD66071"
+	images: [
+		{
+			height: 1.0d
+			image: "ftbquests:textures/gui/alert.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.5d
+			y: 5.0d
+		}
+		{
+			height: 1.0d
+			image: "ftbquests:textures/gui/alert.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.5d
+			y: 7.5d
+		}
+		{
+			height: 1.0d
+			image: "ftbquests:textures/gui/alert.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.5d
+			y: 5.0d
+		}
+		{
+			height: 1.0d
+			image: "ftbquests:textures/gui/alert.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.5d
+			y: 7.5d
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "04C0407588545D88"
+			size: 2.0d
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "minecraft:textures/painting/humble.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "04614BB48ACC1EB4"
+				race: "tensura:human"
+				type: "tensura_ftb:race"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["04C0407588545D88"]
+			hide_until_deps_complete: true
+			id: "4D3265ACD45F135A"
+			size: 1.5d
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "tensura:textures/battlewill/battlewill.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "2579188726E6B87A"
+				race: "tensura:enlightened_human"
+				type: "tensura_ftb:race"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			id: "2ECAF51803C76A8B"
+			size: 1.5d
+			tasks: [{
+				id: "6BEA21E27110ED5A"
+				race: "tensura:vampire"
+				type: "tensura_ftb:race"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			can_repeat: false
+			dependencies: ["4D3265ACD45F135A"]
+			hide_until_deps_complete: true
+			icon: {
+				components: {
+					"ftbquests:icon": "tensura:textures/battlewill/diamond_path.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "617989B103A5CDAA"
+			size: 1.5d
+			tasks: [{
+				id: "60CDF21F56822BC0"
+				race: "tensura:human_saint"
+				type: "tensura_ftb:race"
+			}]
+			x: -1.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["617989B103A5CDAA"]
+			hide_until_deps_complete: true
+			id: "35297044CACD375B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "05CC08507687D98E"
+				table_id: 6523348103319586315L
+				type: "choice"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "7C8FF3D4BA81E273"
+				race: "tensura:divine_human"
+				type: "tensura_ftb:race"
+			}]
+			x: -1.5d
+			y: 7.5d
+		}
+	]
+}

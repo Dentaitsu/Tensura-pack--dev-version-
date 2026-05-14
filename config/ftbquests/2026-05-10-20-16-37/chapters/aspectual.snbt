@@ -1,0 +1,32 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aspectual"
+	group: "0D90094331914447"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensura:textures/magic/aspectual/dimension_cutter.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "692388A6AAD50336"
+	order_index: 0
+	quest_links: [ ]
+	quests: [{
+		id: "01A73C5987A5E299"
+		rewards: [{
+			id: "79315384305B65B1"
+			item: {
+				count: 1
+				id: "tensura:silver_coin"
+			}
+			type: "item"
+		}]
+		tasks: [{
+			id: "5921DD34E19F4592"
+			type: "checkmark"
+		}]
+		x: -9.5d
+		y: -2.0d
+	}]
+}

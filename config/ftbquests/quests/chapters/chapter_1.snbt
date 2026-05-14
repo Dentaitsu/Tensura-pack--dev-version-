@@ -1,0 +1,56 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_1"
+	group: "003A7B49D6FC7E86"
+	id: "270E361AA83F98C8"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensura:textures/magic/aspectual/reincarnation.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "2CBA8CC24A5586B6"
+			rewards: [{
+				auto: "enabled"
+				existence: "MAX_EP"
+				id: "4EF1CDDE322909C7"
+				type: "tensura_ftb:existence_value"
+				value: 100
+			}]
+			size: 3.0d
+			tasks: [{
+				id: "58E93C847AA6C50B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2CBA8CC24A5586B6"]
+			hide_until_deps_complete: true
+			id: "2C294C698D017370"
+			rewards: [{
+				id: "2C42B4E5F0830EEF"
+				item: {
+					count: 1
+					id: "tensura:race_reset_scroll"
+				}
+				type: "item"
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "46CD59F34AA27CB7"
+				points: false
+				type: "xp"
+				value: 10L
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+	]
+}

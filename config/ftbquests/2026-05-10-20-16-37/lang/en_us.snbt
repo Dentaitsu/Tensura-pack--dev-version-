@@ -1,0 +1,136 @@
+{
+	chapter.0333BE6A9E96F163.title: "Unique"
+	chapter.04726E795B6E51F7.title: "Resistances"
+	chapter.0529975A049FEFF7.title: "Equipment "
+	chapter.0843EF1DF3DC9697.title: "Nether"
+	chapter.0E566ECE9BFCB117.title: "Intristic"
+	chapter.1165342E1C7EC7AF.title: "Overworld"
+	chapter.14016404DAFF3F25.title: "Introduction"
+	chapter.206B22CBA1D86118.title: "Ultimate"
+	chapter.2B2E6AD37D27722B.title: "Gaining Power"
+	chapter.2C16E98AC6EB4B0E.title: "Spiritual "
+	chapter.35CB9FE2D89A35B9.title: "Elemental Realm"
+	chapter.3780919CC08BBEED.title: "The End"
+	chapter.40616C01D5A1882C.title: "Skill [Coming Soon]"
+	chapter.43926DA3D7A9457B.title: "Summoning"
+	chapter.44CFA343E18D6071.title: "Common"
+	chapter.4F6B381F2BE7A5E4.title: "Hell"
+	chapter.5A9035EB88194070.title: "Sell"
+	chapter.5FA4DDD9B6434C4F.title: "Extra"
+	chapter.692388A6AAD50336.title: "Aspectual"
+	chapter_group.047092D9B473C1FE.title: "Dimensions"
+	chapter_group.0D90094331914447.title: "Magic"
+	chapter_group.30052B923D9D3E2C.title: "Important"
+	chapter_group.4ED30A8E3E708CEE.title: "Shop"
+	chapter_group.54F5DA02D0DBEF1A.title: "Skills"
+	quest.037CEAAFFCB08C0B.quest_desc: [
+		"Found in Rimuru ogre fight"
+		""
+		"Grants absolutely nothing"
+	]
+	quest.037CEAAFFCB08C0B.quest_subtitle: "Rimuru Tempest"
+	quest.037CEAAFFCB08C0B.title: "I'm not a bad slime!"
+	quest.05FF1848D7BCDCBA.quest_desc: [
+		"Found in the Night Rose structure."
+		""
+		"Drops: "
+		"&4&lNight Rose&r&r &o(sword)&r"
+	]
+	quest.05FF1848D7BCDCBA.quest_subtitle: "I recommend having a lot of MP"
+	quest.05FF1848D7BCDCBA.title: "Luminous Valentine"
+	quest.08202B0C2DCF1EC3.quest_desc: [
+		"Disables all &lmagic based&r flight"
+		""
+		"When &4defeated:&r "
+		"Grants:"
+		"&lGravity manipulation&r"
+		"&lMagic Jamming&r"
+	]
+	quest.08202B0C2DCF1EC3.quest_subtitle: "The Flying Disaster"
+	quest.08202B0C2DCF1EC3.title: "Charybdis"
+	quest.084B61AF575D68A7.title: "Coin Exchange "
+	quest.2CED9FACFEF841DB.quest_desc: [
+		"Tensura bosses are powerful creatures that award you with &6unique&r skills after defeating them."
+		""
+		"Bosses'Rise are considered "
+		"&l\"mini bosses\" &r "
+		"added to test your strength"
+	]
+	quest.2CED9FACFEF841DB.quest_subtitle: "Overworld"
+	quest.2CED9FACFEF841DB.title: "Info"
+	quest.3589F5C3AE4AA770.title: "Waystone"
+	quest.372D929B4416C6C3.quest_desc: [
+		"Found in &f&lThe Orc Disaster Temple&r&r "
+		""
+		"Or feed a &4&lmarionette heart&r&r to an orc and wait for it to reach &l210k EP&r"
+	]
+	quest.372D929B4416C6C3.quest_subtitle: "Orc Disaster"
+	quest.3893CB495887871A.quest_desc: ["nearly forgot the dogs those are here too"]
+	quest.3893CB495887871A.quest_subtitle: "Sands and stones.. and demons"
+	quest.3893CB495887871A.title: "Sands and stones"
+	quest.391EC80CBE5587C5.quest_desc: [""]
+	quest.391EC80CBE5587C5.quest_subtitle: "Street level? Deku upscale"
+	quest.3B72869FDD94CE95.title: "mass extinction"
+	quest.3C58E53E0A8A67A3.quest_desc: [
+		"The Quest shop uses the default tensura coin system you get from:"
+		"&z&lSelling items in the shop"
+		"Doing Quests"
+		"Selling yourself&r&r"
+		""
+		""
+		"\"Hold your enemies close but keeps your coins closer\""
+	]
+	quest.3C58E53E0A8A67A3.quest_subtitle: "Money!!"
+	quest.3CA76C4FFE4769CA.quest_desc: [
+		"Find Important boss structures!"
+		""
+		"Boss Structures:"
+		""
+		"Rimuru Ogre Fight : Rimuru Tempest"
+		""
+		"Orc Disaster Temple : Orc Disaster"
+		""
+		"Hinata Church : Hinata"
+		""
+		"Night Rose : Luminous Valentine"
+	]
+	quest.3E90DD693F03E236.quest_desc: [
+		"Heal MP quickly "
+		"Also restores HP"
+	]
+	quest.3E90DD693F03E236.title: "Full Potions"
+	quest.42BD9C6B2DF1C8A8.title: "Coin Exchange "
+	quest.4F5A623077ACB122.quest_desc: [
+		"Found in Hinata's Church (Explorers compass)"
+		""
+		"Drops:"
+		""
+		"&dStar Essence&r"
+		"&lStarlight sword&r"
+		"&lMoonlight sword&r"
+	]
+	quest.4F5A623077ACB122.quest_subtitle: "The strongest.... human"
+	quest.4F5A623077ACB122.title: "Hinata"
+	quest.5826C111D5287A09.title: "mass extinction"
+	quest.68EEE798F1784852.title: "mass extinction"
+	quest.6911A53804F1D589.quest_desc: ["Summoned via the otherworlder ritual"]
+	quest.6911A53804F1D589.quest_subtitle: "Shizu"
+	quest.6911A53804F1D589.title: "\"wait why is shizu after rimuru\""
+	quest.70295E596D342D63.title: "Coin Exchange "
+	quest.7091711CFB6F2856.quest_desc: [
+		"2000 EP > 1 soul"
+		""
+		"To evolve you need 10000 souls"
+	]
+	quest.7091711CFB6F2856.quest_subtitle: "Awakening"
+	quest.7091711CFB6F2856.title: "True Demon Lord"
+	quest.71BF733ACDBD43A1.title: "Coin Exchange "
+	quest.7A290A01C334FC0D.quest_desc: ["Find biomes like a weirdo!"]
+	quest.7A290A01C334FC0D.quest_subtitle: "Who needs to find biomes"
+	quest.7A290A01C334FC0D.title: "\"ah yes my favorite plains biome number 42 with a cherry ontop\""
+	task.04FFC665F7484DED.title: "Currency!!!"
+	task.09AC980852D00C54.title: "Explorer's Compass"
+	task.7478B11730559BEE.title: "Kill The Orc Disaster"
+	task.78AA5E82FF39E3E2.title: "WIP"
+	task.7E3CC9AF00AA1469.title: "Reach 10000 EP"
+}

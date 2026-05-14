@@ -1,0 +1,89 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "nether"
+	group: "047092D9B473C1FE"
+	icon: {
+		components: {
+			"ftbquests:icon": "iceandfire:item/dragonsteel_fire_sword_icon"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "0843EF1DF3DC9697"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "36634A0C4F138D9C"
+			rewards: [{
+				id: "19A74ACC7F0753A6"
+				item: {
+					count: 1
+					id: "tensura:silver_coin"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 2.0d
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "57141972E24D1A1B"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["57141972E24D1A1B"]
+			id: "6C842AB78106E71D"
+			shape: "square"
+			tasks: [{
+				entity: "cataclysm:ignis"
+				id: "5B62AE4B33C882D3"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["57141972E24D1A1B"]
+			id: "4B63B7893AA261B0"
+			shape: "square"
+			tasks: [{
+				entity: "block_factorys_bosses:underworld_knight"
+				id: "356B9581648E409D"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["57141972E24D1A1B"]
+			id: "01F943917296CA8C"
+			shape: "square"
+			tasks: [{
+				entity: "cataclysm:netherite_monstrosity"
+				id: "5C3B7F82A181081D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["57141972E24D1A1B"]
+			id: "33540D77F7CA2CEA"
+			shape: "square"
+			tasks: [{
+				advancement: "minecraft:nether/find_fortress"
+				criterion: ""
+				id: "541D063CF4D485BD"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+	]
+}

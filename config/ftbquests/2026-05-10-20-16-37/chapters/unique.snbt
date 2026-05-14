@@ -1,0 +1,32 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "unique"
+	group: "54F5DA02D0DBEF1A"
+	icon: {
+		components: {
+			"ftbquests:icon": "mysticism:textures/skill/unique/cultivator.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "0333BE6A9E96F163"
+	order_index: 4
+	quest_links: [ ]
+	quests: [{
+		id: "66C9F04BCF980EC4"
+		rewards: [{
+			id: "0467A01DF695A8AF"
+			item: {
+				count: 1
+				id: "tensura:silver_coin"
+			}
+			type: "item"
+		}]
+		tasks: [{
+			id: "5F88B6FAEBF22C99"
+			type: "checkmark"
+		}]
+		x: -9.5d
+		y: -2.0d
+	}]
+}

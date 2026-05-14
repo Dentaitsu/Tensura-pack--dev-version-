@@ -1,0 +1,29 @@
+{
+	id: "5A879689AC95060B"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{
+			ability: "tensura:great_sage"
+			auto: "enabled"
+			id: "196483DA0D4A6B3B"
+			removeTime: -1
+			status: "LEARNT"
+			type: "tensura_ftb:ability"
+		}
+		{
+			ability: "tensura:predator"
+			id: "3ADE77BE1FF25A04"
+			removeTime: -1
+			status: "LEARNT"
+			type: "tensura_ftb:ability"
+		}
+		{
+			ability: "tensura:merciless"
+			id: "542A2F3BCFBF6896"
+			removeTime: -1
+			status: "LEARNT"
+			type: "tensura_ftb:ability"
+		}
+	]
+}

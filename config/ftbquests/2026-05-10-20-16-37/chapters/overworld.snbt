@@ -1,0 +1,335 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "overworld"
+	group: "047092D9B473C1FE"
+	icon: {
+		components: {
+			"ftbquests:icon": "ftblibrary:icons/art"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "1165342E1C7EC7AF"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			dependencies: ["148A129E11B0B3F5"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensura:textures/skill/unique/starved.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "372D929B4416C6C3"
+			rewards: [{
+				icon: {
+					id: "minecraft:book"
+				}
+				id: "3354A4F640CBCCCB"
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							random_category: "UNIQUE"
+						}
+						"minecraft:custom_name": "{\"extra\":[\": \",{\"translate\":\"book.tensura_skill_books.random.unique\"}],\"translate\":\"item.tensura_skill_books.skill_study_book\"}"
+						"minecraft:lore": ["{\"color\":\"gray\",\"extra\":[{\"translate\":\"book.tensura_skill_books.random.unique\"}],\"italic\":true,\"text\":\"\"}"]
+					}
+					count: 1
+					id: "tensura_skill_books:skill_study_book"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 2.0d
+			tasks: [{
+				entity: "tensura:orc_disaster"
+				id: "7478B11730559BEE"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.5d
+			y: -1.0d
+		}
+		{
+			can_repeat: false
+			dependencies: ["372D929B4416C6C3"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensura:item/slime_core"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "037CEAAFFCB08C0B"
+			rewards: [{
+				icon: {
+					id: "minecraft:book"
+				}
+				id: "0EDECED9934501DE"
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							random_category: "UNIQUE"
+						}
+						"minecraft:custom_name": "{\"extra\":[\": \",{\"translate\":\"book.tensura_skill_books.random.unique\"}],\"translate\":\"item.tensura_skill_books.skill_study_book\"}"
+						"minecraft:lore": ["{\"color\":\"gray\",\"extra\":[{\"translate\":\"book.tensura_skill_books.random.unique\"}],\"italic\":true,\"text\":\"\"}"]
+					}
+					count: 1
+					id: "tensura_skill_books:skill_study_book"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 2.0d
+			tasks: [{
+				entity: "tensura_neb:rimuru_ogre_fight"
+				id: "20FF906B15092D45"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.5d
+			y: -2.5d
+		}
+		{
+			can_repeat: false
+			dependencies: ["372D929B4416C6C3"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensura:textures/skill/extra/magic_jamming.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "08202B0C2DCF1EC3"
+			rewards: [{
+				icon: {
+					id: "minecraft:book"
+				}
+				id: "22810D2E4D54D126"
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							random_category: "UNIQUE"
+						}
+						"minecraft:custom_name": "{\"extra\":[\": \",{\"translate\":\"book.tensura_skill_books.random.unique\"}],\"translate\":\"item.tensura_skill_books.skill_study_book\"}"
+						"minecraft:lore": ["{\"color\":\"gray\",\"extra\":[{\"translate\":\"book.tensura_skill_books.random.unique\"}],\"italic\":true,\"text\":\"\"}"]
+					}
+					count: 1
+					id: "tensura_skill_books:skill_study_book"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 2.0d
+			tasks: [{
+				entity: "tensura:charybdis"
+				id: "412116FBEE52B35B"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.5d
+			y: 0.5d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"037CEAAFFCB08C0B"
+				"08202B0C2DCF1EC3"
+			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensura:item/anti_magic_mask"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6911A53804F1D589"
+			rewards: [{
+				id: "08DA4B7E9B83BABC"
+				item: {
+					count: 1
+					id: "tensura:anti_magic_mask"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 2.0d
+			tasks: [{
+				entity: "tensura:shizu"
+				id: "2B6D20E0A52D5CDD"
+				optional_task: true
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			can_repeat: false
+			dependencies: ["6911A53804F1D589"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensura:textures/skill/unique/starved.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "4F5A623077ACB122"
+			rewards: [{
+				icon: {
+					id: "minecraft:book"
+				}
+				id: "2FE12BD000AF4E00"
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							random_category: "UNIQUE"
+						}
+						"minecraft:custom_name": "{\"extra\":[\": \",{\"translate\":\"book.tensura_skill_books.random.unique\"}],\"translate\":\"item.tensura_skill_books.skill_study_book\"}"
+						"minecraft:lore": ["{\"color\":\"gray\",\"extra\":[{\"translate\":\"book.tensura_skill_books.random.unique\"}],\"italic\":true,\"text\":\"\"}"]
+					}
+					count: 1
+					id: "tensura_skill_books:skill_study_book"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 2.0d
+			tasks: [{
+				entity: "tensura:hinata_sakaguchi"
+				id: "601AB3D7592DA6D0"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: -1.0d
+		}
+		{
+			can_repeat: false
+			dependencies: ["4F5A623077ACB122"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensura:textures/skill/intrinsic/drain.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "05FF1848D7BCDCBA"
+			rewards: [{
+				icon: {
+					id: "minecraft:book"
+				}
+				id: "1A68020F41CDBFB2"
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							random_category: "UNIQUE"
+						}
+						"minecraft:custom_name": "{\"extra\":[\": \",{\"translate\":\"book.tensura_skill_books.random.unique\"}],\"translate\":\"item.tensura_skill_books.skill_study_book\"}"
+						"minecraft:lore": ["{\"color\":\"gray\",\"extra\":[{\"translate\":\"book.tensura_skill_books.random.unique\"}],\"italic\":true,\"text\":\"\"}"]
+					}
+					count: 1
+					id: "tensura_skill_books:skill_study_book"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 2.0d
+			tasks: [{
+				entity: "tensura_neb:luminous_valentine"
+				id: "739E9A3C2915BB5A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 10.0d
+			y: -1.0d
+		}
+		{
+			can_repeat: false
+			dependencies: ["148A129E11B0B3F5"]
+			id: "0667E7F26B15203E"
+			shape: "square"
+			size: 2.0d
+			tasks: [{
+				entity: "block_factorys_bosses:infernal_dragon"
+				id: "6482FBD6648E1E31"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.5d
+			y: 9.0d
+		}
+		{
+			can_repeat: false
+			dependencies: ["148A129E11B0B3F5"]
+			id: "6C10479D805F0284"
+			shape: "square"
+			size: 2.0d
+			tasks: [{
+				entity: "block_factorys_bosses:kraken"
+				id: "3417402FB0CC9A2C"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.0d
+			y: 9.0d
+		}
+		{
+			can_repeat: false
+			dependencies: ["148A129E11B0B3F5"]
+			id: "700E8D28244A54C4"
+			shape: "square"
+			size: 2.0d
+			tasks: [{
+				entity: "block_factorys_bosses:yeti"
+				id: "0547C254BEBAB98F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.5d
+			y: 9.0d
+		}
+		{
+			can_repeat: false
+			dependencies: ["148A129E11B0B3F5"]
+			id: "78CA71DE4592954F"
+			shape: "square"
+			size: 2.0d
+			tasks: [{
+				entity: "block_factorys_bosses:sandworm"
+				id: "44CADE36FC808B9D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			id: "3548A4C6D09D9235"
+			size: 2.0d
+			tasks: [{
+				dimension: "minecraft:overworld"
+				id: "148A129E11B0B3F5"
+				type: "dimension"
+			}]
+			x: -7.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["148A129E11B0B3F5"]
+			id: "2CED9FACFEF841DB"
+			rewards: [{
+				id: "5915E22A3A6C2552"
+				item: {
+					count: 1
+					id: "tensura:silver_coin"
+				}
+				type: "item"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "299607D446BF1357"
+				type: "checkmark"
+			}]
+			x: -3.5d
+			y: 4.0d
+		}
+	]
+}

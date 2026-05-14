@@ -1,0 +1,32 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "intristic"
+	group: "54F5DA02D0DBEF1A"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensura:textures/skill/intrinsic/beast_transformation.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "0E566ECE9BFCB117"
+	order_index: 1
+	quest_links: [ ]
+	quests: [{
+		id: "2EE3DE336DCE236C"
+		rewards: [{
+			id: "621CCA1127FE4AC2"
+			item: {
+				count: 1
+				id: "tensura:silver_coin"
+			}
+			type: "item"
+		}]
+		tasks: [{
+			id: "5FB984E28D710E5E"
+			type: "checkmark"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}

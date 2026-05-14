@@ -1,0 +1,12 @@
+[CombatFlow]
+	#How much attack should a entity gain with this effect?
+	attackMod = 4
+
+[ShiftingArmor]
+	#How much armor should a entity gain with this effect?
+	armorMod = 5
+
+[FlaringForm]
+	#How much armor and armor toughness should a entity gain with this effect?
+	armorMod = 10
+	armorToughMod = 2

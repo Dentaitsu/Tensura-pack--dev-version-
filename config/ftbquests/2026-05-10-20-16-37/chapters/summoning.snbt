@@ -1,0 +1,32 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "summoning"
+	group: "0D90094331914447"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensura:textures/magic/summoning/summon_daemon.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "43926DA3D7A9457B"
+	order_index: 1
+	quest_links: [ ]
+	quests: [{
+		id: "0D15A5FDD870AC85"
+		rewards: [{
+			id: "641027CD8AAC2E69"
+			item: {
+				count: 1
+				id: "tensura:silver_coin"
+			}
+			type: "item"
+		}]
+		tasks: [{
+			id: "21EDCED2EF11821D"
+			type: "checkmark"
+		}]
+		x: -9.5d
+		y: -2.0d
+	}]
+}

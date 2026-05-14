@@ -1,0 +1,32 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "skill_coming_soon"
+	group: "4ED30A8E3E708CEE"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensura:textures/gui/skill/skill_tab_icon.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "40616C01D5A1882C"
+	order_index: 2
+	quest_links: [ ]
+	quests: [{
+		id: "4590A482F837F6D7"
+		rewards: [{
+			id: "265461512C991412"
+			item: {
+				count: 1
+				id: "tensura:silver_coin"
+			}
+			type: "item"
+		}]
+		tasks: [{
+			id: "6D8FD56D407B4ACD"
+			type: "checkmark"
+		}]
+		x: -19.5d
+		y: -2.5d
+	}]
+}

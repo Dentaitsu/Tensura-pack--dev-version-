@@ -1,0 +1,8 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"cataclysm:berserker_soul_amulet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tensura_neb:rimuru_ogre_fight_spawn_egg"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tensura:monster_leather_c"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tensura:monster_leather_d"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"block_factorys_bosses:coin_pile"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

@@ -1,0 +1,130 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "introduction"
+	group: "30052B923D9D3E2C"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensura:textures/temp_textures/item/exclaimed_rimuru.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "14016404DAFF3F25"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "tensura:pouch_special_a"
+			}
+			id: "3C58E53E0A8A67A3"
+			rewards: [{
+				id: "5B887B73585DF9E3"
+				item: {
+					count: 1
+					id: "tensura:pouch_special_a"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 2.0d
+			tasks: [{
+				id: "04FFC665F7484DED"
+				type: "checkmark"
+			}]
+			x: -0.5d
+			y: -2.0d
+		}
+		{
+			icon: {
+				id: "naturescompass:naturescompass"
+			}
+			id: "7A290A01C334FC0D"
+			rewards: [{
+				id: "47A9D21B8A4EE51A"
+				item: {
+					count: 1
+					id: "naturescompass:naturescompass"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4CDCFC3A4A9F325E"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: 0.5d
+		}
+		{
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "3CA76C4FFE4769CA"
+			rewards: [{
+				id: "21F05D90DC373C32"
+				item: {
+					count: 1
+					id: "explorerscompass:explorerscompass"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "09AC980852D00C54"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensura:item/full_potion"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "3E90DD693F03E236"
+			rewards: [{
+				count: 3
+				id: "5EB393E16FA975A9"
+				item: {
+					count: 1
+					id: "tensura:full_potion"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "6A38C57EE11A536F"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensura:textures/background.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "7091711CFB6F2856"
+			rewards: [{
+				id: "15397692EE33E1B6"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "1EBB72E31CD37049"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 2.5d
+		}
+	]
+}

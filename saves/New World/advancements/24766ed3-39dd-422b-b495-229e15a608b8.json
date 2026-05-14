@@ -1,0 +1,192 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-05-14 12:34:19 +0200"
+    },
+    "done": true
+  },
+  "iceandfire:iceandfire/root": {
+    "criteria": {
+      "tick": "2026-05-14 12:34:19 +0200"
+    },
+    "done": true
+  },
+  "dungeons_arise:wda_root": {
+    "criteria": {
+      "WDA": "2026-05-14 12:34:19 +0200"
+    },
+    "done": true
+  },
+  "betterdungeons:root": {
+    "criteria": {
+      "always": "2026-05-14 12:34:19 +0200"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:system/first_join": {
+    "criteria": {
+      "on_login": "2026-05-14 12:34:19 +0200"
+    },
+    "done": true
+  },
+  "lootr:root": {
+    "criteria": {
+      "always_true": "2026-05-14 12:34:19 +0200"
+    },
+    "done": true
+  },
+  "biomesoplenty:biomesoplenty/root": {
+    "criteria": {
+      "field": "2026-05-14 12:34:20 +0200"
+    },
+    "done": true
+  },
+  "biomesoplenty:biomesoplenty/all_biomes": {
+    "criteria": {
+      "gravel_beach": "2026-05-14 12:35:04 +0200",
+      "field": "2026-05-14 12:34:20 +0200",
+      "overgrown_greens": "2026-05-14 14:54:55 +0200"
+    },
+    "done": false
+  },
+  "iceandfire:recipes/misc/dragon_ice": {
+    "criteria": {
+      "has_item": "2026-05-14 12:34:39 +0200"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/building_blocks/ash": {
+    "criteria": {
+      "has_item": "2026-05-14 12:34:39 +0200"
+    },
+    "done": true
+  },
+  "tensura:real_adventure": {
+    "criteria": {
+      "ability": "2026-05-14 12:34:39 +0200"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/misc/skull_to_bone_meal": {
+    "criteria": {
+      "has_item": "2026-05-14 12:34:39 +0200"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/food/gold_pile": {
+    "criteria": {
+      "has_item": "2026-05-14 12:34:39 +0200"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/misc/dragon_meal": {
+    "criteria": {
+      "has_item": "2026-05-14 12:34:39 +0200"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/misc/blindfold": {
+    "criteria": {
+      "has_item": "2026-05-14 12:34:39 +0200"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/misc/earplugs": {
+    "criteria": {
+      "has_item": "2026-05-14 12:34:39 +0200"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/decorations/copper_pile": {
+    "criteria": {
+      "has_item": "2026-05-14 12:34:39 +0200"
+    },
+    "done": true
+  },
+  "tensura:fast_learner": {
+    "criteria": {
+      "skill": "2026-05-14 12:34:39 +0200"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/misc/copper_nuggets_to_ingot": {
+    "criteria": {
+      "has_item": "2026-05-14 12:34:39 +0200"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/building_blocks/crackled_to_gravel": {
+    "criteria": {
+      "has_item": "2026-05-14 12:34:39 +0200"
+    },
+    "done": true
+  },
+  "tensura:reincarnated": {
+    "criteria": {
+      "reincarnation": "2026-05-14 12:34:39 +0200"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/misc/dragon_stick": {
+    "criteria": {
+      "has_item": "2026-05-14 12:34:39 +0200"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/misc/copper_ingot_to_nuggets": {
+    "criteria": {
+      "has_item": "2026-05-14 12:34:39 +0200"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:beach": "2026-05-14 12:35:08 +0200",
+      "minecraft:dark_forest": "2026-05-14 15:00:19 +0200",
+      "minecraft:ocean": "2026-05-14 14:57:30 +0200",
+      "minecraft:river": "2026-05-14 14:55:56 +0200",
+      "minecraft:birch_forest": "2026-05-14 14:59:03 +0200"
+    },
+    "done": false
+  },
+  "tensura:d_rank": {
+    "criteria": {
+      "ep": "2026-05-14 14:58:53 +0200"
+    },
+    "done": true
+  },
+  "tensura:empowerment": {
+    "criteria": {
+      "ep": "2026-05-14 14:58:53 +0200"
+    },
+    "done": true
+  },
+  "minecraft:adventure/kill_all_mobs": {
+    "criteria": {
+      "minecraft:skeleton": "2026-05-14 14:58:53 +0200",
+      "minecraft:zombie": "2026-05-14 14:58:53 +0200",
+      "minecraft:creeper": "2026-05-14 14:58:53 +0200",
+      "minecraft:drowned": "2026-05-14 14:58:53 +0200"
+    },
+    "done": false
+  },
+  "tensura:c_rank": {
+    "criteria": {
+      "ep": "2026-05-14 14:58:53 +0200"
+    },
+    "done": true
+  },
+  "minecraft:adventure/root": {
+    "criteria": {
+      "killed_something": "2026-05-14 14:58:53 +0200"
+    },
+    "done": true
+  },
+  "minecraft:adventure/kill_a_mob": {
+    "criteria": {
+      "minecraft:drowned": "2026-05-14 14:58:53 +0200"
+    },
+    "done": true
+  },
+  "DataVersion": 3955
+}
